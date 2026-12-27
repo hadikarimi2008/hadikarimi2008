@@ -1,7 +1,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=hadikarimi2008&color=2D3748&label=Profile+Views)
 
 
-# 👋 Hi, I'm Hadi
+# Hi, I'm Hadi
 
 > **About Me:**
 > <br>I’m Hadi, a 18-year-old front-end developer from Iran with a strong passion for building modern, responsive, and high-performance web applications. I specialize in creating clean user interfaces and seamless user experiences using technologies such as HTML, CSS, JavaScript, React, and Next.js.<br><br>I’m highly motivated to grow in the field of web development, continuously learn new tools and frameworks, and improve both my technical and creative skills. My goal is to become a world-class developer who can build real, scalable products and contribute to impactful projects.<br><br>Beyond coding, I’m always exploring new ideas, sharpening my problem-solving abilities, and staying up-to-date with the latest trends in the frontend ecosystem.
@@ -11,9 +11,9 @@
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
-### 🎨 Frontend
+### Frontend
 <div align="center">
 
 ![HTML5](https://img.shields.io/badge/html5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
@@ -28,7 +28,7 @@
 
 </div>
 
-### ⚙️ Backend & Languages
+### Backend & Languages
 <div align="center">
 
 ![Node JS](https://img.shields.io/badge/node.js-339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -39,7 +39,7 @@
 
 </div>
 
-### 🛠️ Tools & Hosting
+### Tools & Hosting
 <div align="center">
 
 ![Git](https://img.shields.io/badge/git-F05032.svg?style=for-the-badge&logo=git&logoColor=white)
@@ -72,7 +72,7 @@ const hadi = {
 ```
 
 ---
-## 📄 Professional Identity
+## Professional Identity
 
 <div align="center">
   <a href="https://github.com/DevAlexander2008/alexander-identity">
@@ -84,7 +84,7 @@ const hadi = {
 
 ---
 
-## 🎓 Certifications & Credentials
+## Certifications & Credentials
 
 <div align="center">
 
